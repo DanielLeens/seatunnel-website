@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1150
+- Total current docs pages: 1162
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -101,6 +101,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-hbase
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-hive
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-aha
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-airtable
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-amplitude
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-asana
@@ -114,6 +115,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-lemlist
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-linear
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-mailchimp
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-matomo
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-myhours
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-notion
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-onesignal
@@ -121,6 +123,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-persistiq
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-posthog
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-shopify
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-solr
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-splunk
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-stripe
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-typeform
@@ -280,6 +283,7 @@
 - https://seatunnel.apache.org/docs/connectors/sink/SNMP
 - https://seatunnel.apache.org/docs/connectors/sink/Snowflake
 - https://seatunnel.apache.org/docs/connectors/sink/Socket
+- https://seatunnel.apache.org/docs/connectors/sink/Solr
 - https://seatunnel.apache.org/docs/connectors/sink/SqlServer
 - https://seatunnel.apache.org/docs/connectors/sink/StarRocks
 - https://seatunnel.apache.org/docs/connectors/sink/Syslog
@@ -290,6 +294,7 @@
 - https://seatunnel.apache.org/docs/connectors/sink/Zendesk
 - https://seatunnel.apache.org/docs/connectors/source
 - https://seatunnel.apache.org/docs/connectors/source/Activemq
+- https://seatunnel.apache.org/docs/connectors/source/Aha
 - https://seatunnel.apache.org/docs/connectors/source/Airtable
 - https://seatunnel.apache.org/docs/connectors/source/AmazonDocumentDB
 - https://seatunnel.apache.org/docs/connectors/source/AmazonDynamoDB
@@ -351,6 +356,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/Lemlist
 - https://seatunnel.apache.org/docs/connectors/source/LocalFile
 - https://seatunnel.apache.org/docs/connectors/source/Mailchimp
+- https://seatunnel.apache.org/docs/connectors/source/Matomo
 - https://seatunnel.apache.org/docs/connectors/source/Maxcompute
 - https://seatunnel.apache.org/docs/connectors/source/Milvus
 - https://seatunnel.apache.org/docs/connectors/source/MongoDB
@@ -678,6 +684,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-hbase
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-hive
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-aha
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-airtable
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-amplitude
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-asana
@@ -691,6 +698,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-lemlist
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-linear
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-mailchimp
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-matomo
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-myhours
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-notion
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-onesignal
@@ -698,6 +706,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-persistiq
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-posthog
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-shopify
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-solr
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-splunk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-stripe
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-typeform
@@ -857,6 +866,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/SNMP
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/Snowflake
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/Socket
+- https://seatunnel.apache.org/zh-CN/docs/connectors/sink/Solr
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/SqlServer
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/StarRocks
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/Syslog
@@ -867,6 +877,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/sink/Zendesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Activemq
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/Aha
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Airtable
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AmazonDocumentDB
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AmazonDynamoDB
@@ -928,6 +939,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Lemlist
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/LocalFile
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Mailchimp
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/Matomo
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Maxcompute
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Milvus
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/MongoDB
