@@ -2726,6 +2726,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-udp</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-web3j</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3927,6 +3932,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/Typesense</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/UDP</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
