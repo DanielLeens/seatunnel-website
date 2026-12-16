@@ -2386,6 +2386,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-clevertap</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-datadog</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3076,6 +3081,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/sink/Jira</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/sink/Kafka</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3407,6 +3417,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/Cassandra</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/CleverTap</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3922,6 +3937,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/Stripe</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/Sybase</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4486,6 +4506,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/getting-started/recipes/local-file-cleanse-and-encrypt</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/getting-started/recipes/multi-table-cdc</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4502,6 +4527,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/getting-started/recipes/mysql-cdc-to-kafka</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/getting-started/recipes/mysql-cdc-to-starrocks</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
