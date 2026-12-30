@@ -2001,6 +2001,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/changelog/connector-http-gong</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/connectors</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -2412,6 +2417,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-gitlab</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-gong</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3537,6 +3547,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/source/Gitlab</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/source/Gong</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
